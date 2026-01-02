@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <title>Car Market</title>
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Car Market</h1>
+      <div id="fees" class="fees">Loading fees…</div>
+    </header>
+
+    <main>
+      <section id="market">
+        <div class="toolbar">
+          <button id="refresh">Refresh Listings</button>
+          <input id="filter" placeholder="Filter model / owner" />
+        </div>
+        <div id="listings" class="listings"></div>
+      </section>
+
+      <aside id="sellerPanel">
+        <h2>Sell Vehicle</h2>
+        <label>Vehicle ID<input id="sellVehicleId" /></label>
+        <label>Price<input id="sellPrice" type="number" /></label>
+        <label>Description<textarea id="sellDesc"></textarea></label>
+        <button id="createListing">Create Listing</button>
+      </aside>
+    </main>
+
+    <div id="modal" class="modal hidden">
+      <div class="modal-card">
+        <div id="modal-body"></div>
+        <div class="modal-actions">
+          <button id="modal-cancel">Cancel</button>
+          <button id="modal-confirm">Confirm</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
